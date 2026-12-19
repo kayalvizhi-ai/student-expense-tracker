@@ -1,0 +1,4 @@
+*.exe
+expense_tracker
+a.out
+expenses.txt
